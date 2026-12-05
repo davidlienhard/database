@@ -186,11 +186,7 @@ class Mysqli implements DatabaseInterface
         try {
             $this->client_info = $this->host_info = $this->server_info = "";
             $this->proto_info = 0;
-            $result = $this->mysqli->close();
-
-            if ($result === false) {
-                throw new DatabaseException("unable to close connection to database");
-            }
+            $this->mysqli->close();
         } catch (\mysqli_sql_exception $e) {
             throw new DatabaseException(
                 $e->getMessage(),
