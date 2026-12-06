@@ -18,8 +18,8 @@
         "email": "github@lienhard.win"
     },
     "require": {
-        "php": "^8.4",
-        "ext-mysqli": "^8.4",
+        "php": "^8.5",
+        "ext-mysqli": "^8.5",
         "davidlienhard/functioncaller": "^1"
     },
     "require-dev": {
