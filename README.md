@@ -15,7 +15,7 @@ You can install through `composer` with:
 composer require davidlienhard/database:^3
 ```
 
-*Note: davidlienhard/database requires PHP 8.4*
+*Note: davidlienhard/database requires PHP 8.5*
 
 ## Examples
 
