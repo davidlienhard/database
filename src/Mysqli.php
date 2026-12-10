@@ -661,6 +661,7 @@ class Mysqli implements DatabaseInterface
                 $dbname = $this->dbname;
             }
 
+            $dbname = str_replace("`", "``", $dbname);
             $result = $this->query("SHOW TABLE STATUS FROM `".$dbname."`");
 
             if (!($result instanceof MysqliResult)) {
