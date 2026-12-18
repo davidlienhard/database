@@ -20,7 +20,11 @@
     "require": {
         "php": "^8.5",
         "ext-mysqli": "^8.5",
+        "ext-pdo": "*",
         "davidlienhard/functioncaller": "^1"
+    },
+    "suggest": {
+        "ext-pdo_mysql": "Required for the PDO MySQL driver"
     },
     "require-dev": {
         "phpunit/phpunit": "^13",
