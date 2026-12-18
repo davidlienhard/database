@@ -17,6 +17,22 @@ composer require davidlienhard/database:^3
 
 *Note: davidlienhard/database requires PHP 8.5*
 
+The `Pdo` driver is an alternative to `Mysqli` for MySQL and requires the
+`pdo_mysql` extension. It uses the same connection arguments, positional
+parameters, and result interface:
+
+```php
+use DavidLienhard\Database\Pdo;
+
+$db = new Pdo();
+$db->connect("hostname", "username", "password", "dbname");
+```
+
+PDO results are buffered to support row counts and seeking. Queries without a
+result set return `false`, as with `Mysqli`; `execute()` reuses the most recent
+prepared query. The query counter includes each successful `query()` or
+`execute()` call.
+
 ## Examples
 
 ### Connect to the Database-Server
